@@ -91,7 +91,6 @@ If you use this code or model in your research, please cite the original paper:
 
 > **OITM: An Object-Type Interaction and Temporal Model for Object-Centric Process Mining**
 > *Anukriti Tripathi, Anshul Singh, Hrithik Roshan, Abhishek Kumar, Ranjana Vyas, and OP Vyas*
-> Indian Institute of Information Technology Allahabad, Prayagraj, India
 
 ## License
 
